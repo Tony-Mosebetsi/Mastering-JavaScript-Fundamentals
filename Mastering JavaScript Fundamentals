@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Fundamentals Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mastering JavaScript Fundamentals</h1>
+    </header>
+
+    <main>
+        <section class="assignment-section">
+            <h2>Part 1 & 4: Conditionals & DOM Interaction</h2>
+            <div class="user-input-area">
+                <input type="number" id="ageInput" placeholder="Enter your age">
+                <button id="checkAgeButton">Check Eligibility</button>
+            </div>
+            <p id="eligibilityResult">Result will appear here...</p>
+            
+            <button id="toggleButton">Toggle Background</button>
+        </section>
+
+        <hr>
+
+        <section class="assignment-section">
+            <h2>Part 3 & 4: Loops & Dynamic Element Creation</h2>
+            <button id="generateListButton">Generate Dynamic List</button>
+            <ul id="dynamicList">
+                <li>Click the button to generate a list via a loop!</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section class="assignment-section">
+            <h2>Part 2: Functions (Check Console for Results!)</h2>
+            <p>Two functions are defined in `script.js`. Check your browser's **Developer Console** to see the returned and logged values from the custom functions.</p>
+        </section>
+        
+    </main>
+
+    <footer>
+        <p>JavaScript code linked via `script.js`</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
